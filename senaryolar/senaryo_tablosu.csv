@@ -1,0 +1,4 @@
+﻿Senaryo,Güzergâh sayısı,Tampon (m),Uzunluk (km),Koridor alanı (ha),Pilot alan payı (%),"Koridor içi düşüş, yerel katsayı (°C)","Koridor içi düşüş, şehir katsayısı (°C)","Pilot ort. düşüş, yerel (°C)","Pilot ort. düşüş, şehir (°C)"
+A,10,40,8.1,62,0.6,-1.48,-3.28,-0.008,-0.019
+B,20,60,17.2,199,1.8,-1.42,-3.16,-0.026,-0.057
+C,37,80,33.4,503,4.5,-1.46,-3.23,-0.066,-0.147
